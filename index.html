@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>⚡ Pokémon Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="pikachu.css">
+</head>
+<body>
+
+
+<div class="bg-animated">
+  <div class="cloud cloud1"></div>
+  <div class="cloud cloud2"></div>
+  <div class="cloud cloud3"></div>
+  <div class="cloud cloud4"></div>
+  <div class="hill hill1"></div>
+  <div class="hill hill2"></div>
+  <div class="hill hill3"></div>
+  <div class="poke-float poke1">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" stroke="#e53e3e" stroke-width="6" fill="white" />
+      <path d="M50 2C28 2 10 20 10 42h80c0-22-18-40-40-40z" fill="#e53e3e" />
+      <circle cx="50" cy="50" r="16" fill="#e53e3e" stroke="white" stroke-width="5" />
+      <circle cx="50" cy="50" r="6" fill="white" />
+    </svg>
+  </div>
+  <div class="poke-float poke2">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" stroke="#e53e3e" stroke-width="6" fill="white" />
+      <path d="M50 2C28 2 10 20 10 42h80c0-22-18-40-40-40z" fill="#e53e3e" />
+      <circle cx="50" cy="50" r="16" fill="#e53e3e" stroke="white" stroke-width="5" />
+      <circle cx="50" cy="50" r="6" fill="white" />
+    </svg>
+  </div>
+  <div class="poke-float poke3">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" stroke="#e53e3e" stroke-width="6" fill="white" />
+      <path d="M50 2C28 2 10 20 10 42h80c0-22-18-40-40-40z" fill="#e53e3e" />
+      <circle cx="50" cy="50" r="16" fill="#e53e3e" stroke="white" stroke-width="5" />
+      <circle cx="50" cy="50" r="6" fill="white" />
+    </svg>
+  </div>
+  <div class="poke-float poke4">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" stroke="#e53e3e" stroke-width="6" fill="white" />
+      <path d="M50 2C28 2 10 20 10 42h80c0-22-18-40-40-40z" fill="#e53e3e" />
+      <circle cx="50" cy="50" r="16" fill="#e53e3e" stroke="white" stroke-width="5" />
+      <circle cx="50" cy="50" r="6" fill="white" />
+    </svg>
+  </div>
+  <div class="bolt bolt1"><i class="fas fa-bolt"></i></div>
+  <div class="bolt bolt2"><i class="fas fa-bolt"></i></div>
+  <div class="bolt bolt3"><i class="fas fa-bolt"></i></div>
+  <div class="bolt bolt4"><i class="fas fa-bolt"></i></div>
+  <div class="sparkle sparkle1"></div>
+  <div class="sparkle sparkle2"></div>
+  <div class="sparkle sparkle3"></div>
+</div>
+
+
+<div class="glass-card">
+  <div class="text-center mb-6">
+    <h1 class="text-4xl sm:text-5xl font-bold text-[#1e293b] tracking-tight flex items-center justify-center gap-2 flex-wrap">
+      <span>⚡</span> Pokémon Finder
+    </h1>
+    <p class="text-gray-600 text-base sm:text-lg mt-1 font-medium">"Search any Pokémon and discover its information."</p>
+  </div>
+
+  <div class="flex flex-col sm:flex-row gap-4 items-center mb-8">
+    <div class="search-wrapper w-full">
+      <i class="fas fa-pokeball"></i>
+      <input type="text" placeholder="e.g. Pikachu, Charizard ..." id="pokemon-search-input" class="w-full">
+    </div>
+    <button class="btn-yellow w-full sm:w-auto flex-shrink-0" id="search-button">
+      <i class="fas fa-search mr-2"></i> Search
+    </button>
+  </div>
+
+  <div id="pokemon-card-container" class="poke-card">
+    <div class="flex flex-col items-center">
+      <div id="pokemon-image-wrapper" class="mb-2">
+        <img id="pokemon-image" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu" class="poke-img">
+      </div>
+      <div class="text-center">
+        <h2 id="pokemon-name" class="text-3xl font-bold text-gray-800">Pikachu</h2>
+        <span id="pokemon-id" class="text-sm font-semibold text-gray-500 bg-gray-100 px-4 py-1 rounded-full inline-block mt-1">#0025</span>
+      </div>
+      <div id="pokemon-types" class="flex flex-wrap justify-center gap-2 my-4">
+        <span class="type-badge electric">⚡ Electric</span>
+      </div>
+      <div class="w-full grid grid-cols-2 gap-x-4 gap-y-2 mt-2 text-sm sm:text-base">
+        <div class="info-row"><i class="fas fa-ruler-vertical"></i><span class="info-label">Height</span><span id="pokemon-height" class="info-value">0.4 m</span></div>
+        <div class="info-row"><i class="fas fa-weight-hanging"></i><span class="info-label">Weight</span><span id="pokemon-weight" class="info-value">6.0 kg</span></div>
+        <div class="info-row col-span-2"><i class="fas fa-star"></i><span class="info-label">Base Exp.</span><span id="pokemon-base-exp" class="info-value">112</span></div>
+        <div class="info-row col-span-2"><i class="fas fa-paw"></i><span class="info-label">Abilities</span><span id="pokemon-abilities" class="info-value">Static, Lightning Rod</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center text-xs text-gray-400 mt-6 tracking-wide">
+    <i class="fas fa-pokeball mr-1"></i> Gotta Catch 'Em All
+  </div>
+</div>
+
+<script src="pokemon.js"></script>
+
+</body>
+</html>
